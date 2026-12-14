@@ -1,0 +1,9 @@
+data/
+results/
+logs/
+audio_data/
+__pycache__/
+*.npz
+*.pt
+*.bin
+*.safetensors
